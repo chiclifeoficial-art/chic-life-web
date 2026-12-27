@@ -1,6 +1,6 @@
 [
   {
-    "id": "3de956d0-9353-4793-acde-994c33850199",
+    "id": "880bfcce-3717-438a-8b1c-010f3dfb2024",
     "titulo": "Tip Chic Life: tips para cabello rizado y definido",
     "subtitulo": "Cuida tu cabello con estos consejos de expertas",
     "descripcion": "Descubre los mejores tips para el cuidado de tu cabello con nuestras expertas en belleza.",
@@ -12,8 +12,8 @@
     "color_fondo": "#0F172A",
     "color_texto": "#FBBF24",
     "posicion": "hero",
-    "fecha_inicio": "2026-12-08T18:00:02.127Z",
-    "fecha_fin": "2026-12-13T18:00:02.127Z",
+    "fecha_inicio": "2026-12-22T19:44:02.830Z",
+    "fecha_fin": "2026-12-27T19:44:02.830Z",
     "requiere_inscripcion": 0,
     "api_url": null
   }
